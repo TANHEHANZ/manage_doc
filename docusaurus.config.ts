@@ -6,7 +6,7 @@ import type * as Preset from "@docusaurus/preset-classic";
 
 const config: Config = {
   title: "Documentacion ",
-  tagline: "Dinosaurs are cool",
+  tagline: "Documentacion del sistema de catastro de la ciudad de Cochabamba",
   favicon: "img/favicon.ico",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -77,8 +77,8 @@ const config: Config = {
     navbar: {
       title: "",
       logo: {
-        alt: "My Site Logo",
-        src: "img/logo.svg",
+        alt: "Logo cochabamba",
+        src: "img/logo.png",
       },
       items: [
         {
